@@ -37,7 +37,8 @@ small, a, #parts, #records p { color: var(--muted); font-size: 13px; }
 output { font-size: 14px; }
 button, input, select { font: inherit; color: inherit; border: none; background: transparent; }
 button, select { cursor: pointer; }
-button:hover { filter: brightness(1.15); background-color: #ffffff0d; }
+button:hover { filter: brightness(1.15); }
+button:not(.add):hover { background-color: #ffffff0d; }
 select, .stepper, #date {
   background: #0f1622;
   border: 1px solid #364359;
